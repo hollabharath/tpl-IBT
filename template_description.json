@@ -1,0 +1,117 @@
+{
+  "Name": "Indian Brain Templates",
+  "Identifier": "IBT",
+  "BIDSVersion": "1.1.0",
+  "TemplateFlowVersion": "1.0.0",
+  "License": "See LICENSE file",
+  "Authors": [
+    "Bharath Holla",
+    "Paul A. Taylor",
+    "Daniel R. Glen",
+    "John A. Lee",
+    "Nilakshi Vaidya",
+    "Urvakhsh M. Mehta",
+    "Ganesan Venkatasubramanian",
+    "Pramod Pal",
+    "Jitender Saini",
+    "Naren P. Rao",
+    "Chirag Ahuja",
+    "Rebecca Kuriyan",
+    "Murali Krishna",
+    "Debashish Basu",
+    "Kartik Kalyanram",
+    "Amit Chakrabarti",
+    "Dimitri Papadopoulos Orfanos",
+    "Gareth J. Barker",
+    "Robert W. Cox",
+    "Gunter Schumann",
+    "Rose Dawn Bharath",
+    "Vivek Benegal"
+  ],
+  "Curators": [
+    "Bharath Holla",
+    "Paul A. Taylor"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1002/hbm.25182",
+    "https://afni.nimh.nih.gov/pub/dist/tgz/IBT_DATASETS.tgz",
+    "https://github.com/hollabharath/tpl-IBT"
+  ],
+  "Species": "Homo sapiens",
+  "cohort": {
+    "C1": {
+      "name": "Late childhood",
+      "age": [
+        6.0,
+        11.0
+      ],
+      "units": "years",
+      "mean_age": 9.3,
+      "n": 28,
+      "percent_female": 46.43
+    },
+    "C2": {
+      "name": "Adolescence",
+      "age": [
+        12.0,
+        18.0
+      ],
+      "units": "years",
+      "mean_age": 15.1,
+      "n": 106,
+      "percent_female": 47.17
+    },
+    "C3": {
+      "name": "Young adulthood",
+      "age": [
+        19.0,
+        25.0
+      ],
+      "units": "years",
+      "mean_age": 21.3,
+      "n": 181,
+      "percent_female": 40.89
+    },
+    "C4": {
+      "name": "Adulthood",
+      "age": [
+        26.0,
+        40.0
+      ],
+      "units": "years",
+      "mean_age": 31.1,
+      "n": 89,
+      "percent_female": 42.7
+    },
+    "C5": {
+      "name": "Late adulthood",
+      "age": [
+        41.0,
+        60.0
+      ],
+      "units": "years",
+      "mean_age": 52.7,
+      "n": 62,
+      "percent_female": 43.55
+    }
+  },
+  "res": {
+    "01": {
+      "origin": [
+        -96.0,
+        -132.0,
+        -78.0
+      ],
+      "shape": [
+        193,
+        229,
+        193
+      ],
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
